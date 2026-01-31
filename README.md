@@ -1,4 +1,5 @@
-TWRP device tree for Fairphone 3
+(Work In Progress)
+Orange Fox device tree for Fairphone 3
 ==================================
 ## Device specifications
 
